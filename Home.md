@@ -1,4 +1,4 @@
 Welcome to the botnet-project wiki!
 
-
-test
+logo
+![logo](file:///C:/Users/Bilal/Pictures/botnetlogo.PNG)
